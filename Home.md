@@ -1,8 +1,9 @@
 Welcome to the myaliens-api wiki!
 
-<ifmodule mod_rewrite.c="">
-RewriteEngine On
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule ^ index.php [QSA,L]
-</ifmodule>
+
+`<ifmodule mod_rewrite.c="">`  
+`RewriteEngine On`  
+`RewriteCond %{REQUEST_FILENAME} !-f`  
+`RewriteCond %{REQUEST_FILENAME} !-d`  
+`RewriteRule ^ index.php [QSA,L]`  
+`</ifmodule>`  
